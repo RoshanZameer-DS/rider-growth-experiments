@@ -2,6 +2,8 @@
 
 **Do the causal methods actually work? A synthetic rider-city world where the true answer is known, so every method can be graded.**
 
+**Live app: <https://rider-growth-experiments.streamlit.app/>**
+
 Real data never tells you the true effect of an incentive, so you can never prove a method is right. This project builds a simulated world with the answer planted in it, then tests the methods a growth team relies on: difference-in-differences for city launches, A/B tooling for rider experiments (sample-ratio check, CUPED, power, clustering), and uplift targeting.
 
 It is the companion to [rider-incentive-uplift](https://github.com/RoshanZameer-DS/rider-incentive-uplift), which analysed a real randomised e-mail test and found the average effect real but targeting unproven. This project shows why a null like that is informative: the same approach recovers the truth, and finds the targeting gain, when the signal exists.
